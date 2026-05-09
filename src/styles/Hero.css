@@ -1,0 +1,66 @@
+.hero {
+    min-height: calc(100vh - 70px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 var(--space-xl);
+}
+
+.hero__content {
+    max-width: 700px;
+}
+
+.hero__greeting {
+    color: var(--color-primary);
+    font-size: var(--text-lg);
+    font-weight: 500;
+    margin-bottom: var(--space-xs);
+}
+
+.hero__title {
+    font-size: var(--text-xl);
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: var(--space-sm);
+}
+
+.hero__bio {
+    font-size: var(--text-md);
+    color: var(--color-text-muted);
+    max-width: 550px;
+    margin-bottom: var(--space-lg);
+}
+
+.hero__buttons {
+    display: flex;
+    gap: var(--space-sm);
+}
+
+.btn {
+    text-decoration: none;
+    padding: 0.75rem 1.75rem;
+    border-radius: var(--radius-sm);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn--primary {
+   background-color: var(--color-primary);
+   color: #fff; 
+}
+
+.btn--primary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.btn--outline {
+    border: 2px solid var(--color-primary);
+    color: var(--color-primary);
+    background-color: transparent;
+}
+
+.btn--outline:hover {
+    background-color: var(--color-primary);
+    color: #fff;
+}
