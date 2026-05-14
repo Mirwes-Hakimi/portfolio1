@@ -1,0 +1,86 @@
+.projects {
+    padding: var(--space-xl) var(--space-xl);
+    background-color: var(--color-bg);
+}
+
+.projects__container {
+    max-width: 900px; /* keeps content readable on whide screen */
+    margin: 0 auto; /*centers the container horizontally */
+}
+
+.projects__heading {
+    font-size: var(--text-2xl);
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: var(--space-lg);
+    position: relative;
+}
+
+.projects__heading::after {
+    content: ''; /*empty element for the line */
+    display: block; /*makes it behave like a block */
+    width: 50px;/* short underline width */
+    height: 3px; /* underline thickess */
+    background-color: var(--color-primary);
+    margin-top: 0.5rem; /* space between text and line */
+}
+
+/*individual project card */
+.projects__card {
+    background-color: var(--color-surface); /*slightly lighter than bg */
+    border: 1px solid var(--color-border);/*subtle border */
+    border-radius: var(--radiud-md);/*rounded corners */
+    padding: var(--space-md);/*inner spacing */
+    display: flex;/*enables flexbox inside card */
+    flex-direction: column; /*stacks children vertically */
+    gap: var(--space-sm); /*space between card elements */
+    transition: transform 0.2s ease, border-color 0.2s ease;/*smooth hover animation */
+
+}
+/* card hover effect lifts up slightly */
+.projects__card:hover {
+    transform: translate(-4px);/*moves card up 4px */
+    border-color: var(--color-primary);/*border turns blue hover */
+}
+ /* project title inside card */
+ .projects__title {
+    font-size: var(--text-lg);
+    font-weight: 600;/*semi bold */
+    color: var(--color-text);
+ }
+ /*project description text */
+ .project__description {
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    flex:1;/* takes up remaining spce pushes buttons to bottom */
+ }
+ /*wrapper for tech tags */
+ .project__tags {
+    display: flex;/*horizontal row */
+    flex-wrap: wrap; /*wraps to next line if too many */
+    gap: var(--space-xs);
+ }
+
+ /*Individual tech tag */
+ .project__tag{
+    background-color: var(--color-bg);
+    color: var(--color-primary);
+    border: 1px solid var(--color-border);
+    padding: 0.2rem 0.6rem;
+    border-radius: var(--radius-sm);
+    font-size: var(--text-xs);
+    font-weight: 500;
+ }
+ /*wrapper for live demo and GitHub buttons */
+ .project__links {
+    display: flex;
+    gap: var(--space-xs);
+    margin-top: auto;
+ }
+
+ .projects__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+ }
