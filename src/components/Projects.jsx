@@ -1,3 +1,4 @@
+import { useContext } from "react";
 import "../styles/Projects.css";
 
 
@@ -34,7 +35,6 @@ const projects = [
 
 function Projects() {
 
- 
 
 
     return (

@@ -4,7 +4,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Projects from './components/Projects';
-import PracticeStudentList from './components/practiceStudentList';
+import Services from './components/Services';
 
 
 function App() {
@@ -16,8 +16,7 @@ function App() {
       <Hero/>
       <About/>
       <Projects/>
-      <PracticeStudentList />
-     
+      <Services/>
     </div>
   )
 }

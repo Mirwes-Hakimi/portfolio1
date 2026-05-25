@@ -1,0 +1,74 @@
+
+
+/* Surface background to alternate with Projects dark background */
+.services {
+  padding: var(--space-xl) var(--space-xl); /* top/bottom and left/right spacing */
+  background-color: var(--color-surface); /* slightly lighter than bg - creates visual rhythm */
+}
+
+/* Centers content and limits max width */
+.services__container {
+  max-width: 900px; /* consistent with other sections */
+  margin: 0 auto; /* centers horizontally */
+}
+
+.services__heading {
+  font-size: var(--text-2xl); /* large heading */
+  font-weight: 700; /* bold */
+  color: var(--color-text); /* white */
+  margin-bottom: var(--space-lg); /* space below heading */
+  position: relative; /* anchor point for ::after underline */
+}
+
+/* Blue underline accent - consistent with other section headings */
+.services__heading::after {
+  content: ''; /* empty element just for the line */
+  display: block; /* respects width and height */
+  width: 50px; /* short underline */
+  height: 3px; /* thin line */
+  background-color: var(--color-primary); /* blue */
+  margin-top: 0.5rem; /* space between text and line */
+}
+
+/* 2x2 grid layout for service cards */
+.services__grid {
+  display: grid; /* enables CSS grid */
+  grid-template-columns: repeat(2, 1fr); /* 2 equal columns */
+  gap: var(--space-md); /* space between cards */
+}
+
+/* Individual service card */
+.service__card {
+  background-color: var(--color-bg); /* darker than section bg */
+  border: 1px solid var(--color-border); /* subtle border */
+  border-radius: var(--radius-md); /* rounded corners */
+  padding: var(--space-md); /* inner spacing */
+  transition: transform 0.2s ease, border-color 0.2s ease; /* smooth hover */
+}
+
+/* Card lifts up on hover */
+.service__card:hover {
+  transform: translateY(-4px); /* moves up 4px */
+  border-color: var(--color-primary); /* border turns blue */
+}
+
+/* Emoji icon at top of card */
+.service__icon {
+  font-size: 2rem; /* large emoji */
+  margin-bottom: var(--space-xs); /* space below icon */
+}
+
+/* Service title */
+.service__title {
+  font-size: var(--text-lg); /* medium-large */
+  font-weight: 600; /* semi-bold */
+  color: var(--color-text); /* white */
+  margin-bottom: var(--space-xs); /* space below title */
+}
+
+/* Service description */
+.service__description {
+  font-size: var(--text-sm); /* smaller text */
+  color: var(--color-text-muted); /* muted gray */
+  line-height: 1.7; /* comfortable reading */
+}
