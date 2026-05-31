@@ -70,5 +70,9 @@
 .service__description {
   font-size: var(--text-sm); /* smaller text */
   color: var(--color-text-muted); /* muted gray */
-  line-height: 1.7; /* comfortable reading */
+  line-height: 1.8; /* comfortable reading */
 }
+
+
+
+

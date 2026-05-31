@@ -6,7 +6,7 @@ const services = [
     id: 1,
     icon: '🎨', /* emoji icon for visual interest */
     title: 'UI Development',
-    description: 'Clean, responsive interfaces built with React and modern CSS. Pixel-perfect implementation from any design.'
+    description: 'Clean, responsive interfaces built with React or Next.js and modern CSS. Pixel perfect implementation from any design.'
   },
   {
     id: 2,
@@ -18,13 +18,13 @@ const services = [
     id: 3,
     icon: '🤖',
     title: 'AI Integration',
-    description: 'Add AI features to your product — chatbots, content generation, smart search using OpenAI or Claude API.'
+    description: 'Add AI features to your product  chatbots, content generation, smart search using OpenAI or Claude API.'
   },
   {
     id: 4,
     icon: '🌐',
     title: 'Business Websites',
-    description: 'Professional websites for small businesses. Clean design, mobile-friendly, and built to convert visitors.'
+    description: 'Professional websites for small businesses. Clean design, mobile friendly, and built to convert visitors.'
   }
 ]
 
